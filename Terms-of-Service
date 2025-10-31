@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gamble+ Bot - Terms of Service</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d1117; /* Dark background matching Discord */
+            color: #c9d1d9; /* Light text color */
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8">
+
+    <div class="max-w-4xl mx-auto space-y-8">
+
+        <!-- Header -->
+        <header class="text-center py-6 bg-[#161b22] rounded-xl shadow-lg border border-[#30363d]">
+            <h1 class="text-4xl font-extrabold text-[#5865f2]">Gamble+ Bot</h1>
+            <p class="mt-2 text-xl text-yellow-400">Terms of Service</p>
+            <p class="mt-1 text-sm text-[#8b949e]">Effective: November 1, 2025</p>
+        </header>
+
+        <!-- Terms Content -->
+        <section class="bg-[#161b22] p-6 sm:p-8 rounded-xl shadow-lg border border-[#30363d] space-y-6">
+            <p class="text-lg">By inviting or using the Gamble+ Discord bot ("the Service"), you agree to these Terms of Service. If you do not agree to these terms, please do not use the Service.</p>
+
+            <!-- 1. Fictional Currency and Value -->
+            <div class="space-y-3">
+                <h3 class="text-xl font-semibold text-gray-300 border-b border-gray-700 pb-1">1. Fictional Currency and Value</h3>
+                <ul class="list-disc list-inside space-y-2 pl-4 text-base text-[#8b949e]">
+                    <li>All currency ("gamblecoins") and prizes within the Service are **purely fictional** and exist only within our database.</li>
+                    <li>Gamblecoins have **no cash value** and cannot be exchanged for real money, goods, services, or any items of real-world value.</li>
+                    <li>No real money or financial instruments are used or accepted by the Service for gameplay.</li>
+                </ul>
+            </div>
+
+            <!-- 2. Acceptable Use -->
+            <div class="space-y-3">
+                <h3 class="text-xl font-semibold text-gray-300 border-b border-gray-700 pb-1">2. Acceptable Use Policy</h3>
+                <ul class="list-disc list-inside space-y-2 pl-4 text-base text-[#8b949e]">
+                    <li>The Service is for entertainment and casual gameplay only.</li>
+                    <li>Abusing exploits, glitches, or errors to gain an unfair advantage (e.g., duplicating coins) is strictly forbidden and will result in a permanent ban and data deletion.</li>
+                    <li>The bot may not be used to facilitate or promote illegal activities, including real-money gambling.</li>
+                </ul>
+            </div>
+
+            <!-- 3. Termination and Disclaimers -->
+            <div class="space-y-3">
+                <h3 class="text-xl font-semibold text-gray-300 border-b border-gray-700 pb-1">3. Termination and Disclaimers</h3>
+                <p class="text-base text-[#8b949e]">We reserve the right to suspend or permanently terminate access to the Service for any user, at any time, without prior notice, for breach of these Terms. The Service is provided "as is" and we are not liable for any loss of fictional coins or data.</p>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center py-4 text-sm text-[#8b949e]">
+            &copy; 2025 Gamble+ Bot. All Rights Reserved.
+        </footer>
+
+    </div>
+
+</body>
+</html>
+
